@@ -5,7 +5,7 @@ Engenharia de Software · UniEVANGÉLICA · Grupo 4
 
 ## Vídeo do pitch
 
-Vídeo: 
+Vídeo: https://drive.google.com/file/d/1pYpAaS3iWyE2N13txt9DrTpYalK6LeQH/view?usp=sharing
 Slides: [`docs/pitch_slides.pdf`](docs/pitch_slides.pdf) · Resumo executivo: [`docs/resumo_executivo.pdf`](docs/resumo_executivo.pdf)
 
 ## Integrantes
