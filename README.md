@@ -6,7 +6,9 @@ Engenharia de Software · UniEVANGÉLICA · Grupo 4
 ## Vídeo do pitch
 
 Vídeo: https://drive.google.com/file/d/1pYpAaS3iWyE2N13txt9DrTpYalK6LeQH/view?usp=sharing
-Slides: [`docs/pitch_slides.pdf`](docs/pitch_slides.pdf) · Resumo executivo: [`docs/resumo_executivo.pdf`](docs/resumo_executivo.pdf)
+
+Repositório: https://github.com/annygabb/investiga-omortesnasrodoviasfederais
+Slides: [`docs/pitch_slides.pdf`](docs/pitch_slides.pdf) · Resumo executivo: [`docs/resumo_executivo.pdf`](docs/resumo_executivo.pdf) · Documentação: [`docs/documentacao_projeto.pdf`](docs/documentacao_projeto.pdf)
 
 ## Integrantes
 
@@ -76,6 +78,7 @@ projeto-grupo04/
 └── docs/
     ├── dicionario_dados.md            # colunas da tabela final, tabelas e fontes
     ├── diagrama_pipeline.png          # desenho do pipeline
+    ├── documentacao_projeto.pdf
     ├── pitch_slides.pdf
     ├── pitch_video.md                 # link do vídeo
     └── resumo_executivo.pdf
@@ -86,8 +89,8 @@ projeto-grupo04/
 No computador
 
 ```bash
-git clone <URL-DO-REPOSITÓRIO>
-cd projeto-grupo04
+git clone https://github.com/annygabb/investiga-omortesnasrodoviasfederais.git
+cd investiga-omortesnasrodoviasfederais
 pip install -r requirements.txt
 jupyter notebook
 ```
@@ -105,8 +108,8 @@ No Google Colab
 Numa célula nova no topo de cada notebook:
 
 ```python
-!git clone <URL-DO-REPOSITÓRIO>
-%cd projeto-grupo04/notebooks
+!git clone https://github.com/annygabb/investiga-omortesnasrodoviasfederais.git
+%cd investiga-omortesnasrodoviasfederais/notebooks
 !pip install -q holidays xlrd
 ```
 
